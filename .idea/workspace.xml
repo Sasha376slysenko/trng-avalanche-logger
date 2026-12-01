@@ -4,7 +4,31 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="21fccc7e-87ee-4f2e-983d-0107a3b22750" name="Changes" comment="" />
+    <list default="true" id="21fccc7e-87ee-4f2e-983d-0107a3b22750" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logger/trng_data_20261116_001956.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/NG_1_kt_315/trng_data_20261116_001956.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/logger/trng_data_20261118_174937.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/NG_1_kt_315/trng_data_20261118_174937.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modeling/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/ising_model/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modeling/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/ising_model/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modeling/model.py" beforeDir="false" afterPath="$PROJECT_DIR$/ising_model/model.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modeling/vpython_view.py" beforeDir="false" afterPath="$PROJECT_DIR$/ising_model/vpython_view.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Autonomous_power_supply/01_autocorr_bits (9).png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Autonomous_power_supply/01_autocorr_bits (9).png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Autonomous_power_supply/01b_autocorr_codes_psd (6).png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Autonomous_power_supply/01b_autocorr_codes_psd (6).png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Autonomous_power_supply/02_03_bias_raw_and_xor (3).png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Autonomous_power_supply/02_03_bias_raw_and_xor (3).png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Autonomous_power_supply/04_channels_evolution (1).png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Autonomous_power_supply/04_channels_evolution (1).png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Autonomous_power_supply/05_raw_histograms (2).png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Autonomous_power_supply/05_raw_histograms (2).png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Autonomous_power_supply/06_pi_monte_carlo (4).png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Autonomous_power_supply/06_pi_monte_carlo (4).png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Autonomous_power_supply/07_variance (5).png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Autonomous_power_supply/07_variance (5).png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Autonomous_power_supply/08_common_spikes (8).png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Autonomous_power_supply/08_common_spikes (8).png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Centralized_network/01_autocorr_bits.png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Centralized_network/01_autocorr_bits.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Centralized_network/01b_autocorr_codes_psd.png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Centralized_network/01b_autocorr_codes_psd.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Centralized_network/02_03_bias_raw_and_xor.png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Centralized_network/02_03_bias_raw_and_xor.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Centralized_network/04_channels_evolution.png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Centralized_network/04_channels_evolution.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Centralized_network/05_raw_histograms.png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Centralized_network/05_raw_histograms.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Centralized_network/06_pi_monte_carlo.png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Centralized_network/06_pi_monte_carlo.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Centralized_network/07_variance.png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Centralized_network/07_variance.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/result_analys/Results_KT315/Centralized_network/08_common_spikes.png" beforeDir="false" afterPath="$PROJECT_DIR$/reports/01_statistical_analysis/Results_KT315/Centralized_network/08_common_spikes.png" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -22,61 +46,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1693587205842511E-143" />
-      <entry key="MS500" value="2.6024884293572356E-29" />
-      <entry key="S2" value="9.722270743741131E-8" />
-      <entry key="S5" value="0.0032442422702885832" />
-      <entry key="S10" value="0.12643615411941272" />
-      <entry key="S30" value="2.0731912132145243" />
-      <entry key="S60" value="5.59856126155791" />
-      <entry key="M2" value="12.30769435696934" />
-      <entry key="M5" value="30.144069950184793" />
-      <entry key="M10" value="49.317750458792844" />
-      <entry key="M15" value="60.05181875151259" />
-      <entry key="M30" value="74.44705170750146" />
-      <entry key="H1" value="83.5001240698507" />
-      <entry key="H2" value="92.1407390098993" />
-      <entry key="H4" value="130.1208979470403" />
-      <entry key="D1" value="700.2765201263935" />
-      <entry key="W1" value="1419.8166484899768" />
+      <entry key="MS100" value="2.1506499614284318E-184" />
+      <entry key="MS500" value="1.98449318095283E-37" />
+      <entry key="S2" value="9.97888801974319E-10" />
+      <entry key="S5" value="3.757472278889507E-4" />
+      <entry key="S10" value="0.027355863682058078" />
+      <entry key="S30" value="0.4780792707298102" />
+      <entry key="S60" value="0.9777789134191534" />
+      <entry key="M2" value="1.408442389656119" />
+      <entry key="M5" value="3.863264406011784" />
+      <entry key="M10" value="19.90651575645066" />
+      <entry key="M15" value="43.361138480994" />
+      <entry key="M30" value="107.84830790999374" />
+      <entry key="H1" value="182.62357947799399" />
+      <entry key="H2" value="253.3948567020051" />
+      <entry key="H4" value="328.77483652798225" />
+      <entry key="D1" value="916.8043053717489" />
+      <entry key="W1" value="1709.2810205419867" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000016321267" />
-      <entry key="S10" value="1.0000404102678953" />
-      <entry key="S30" value="1.0379017567840352" />
-      <entry key="S60" value="1.292498554843452" />
-      <entry key="M2" value="2.17499249950216" />
-      <entry key="M5" value="4.974785781872557" />
-      <entry key="M10" value="7.687745271503735" />
-      <entry key="M15" value="9.069419669417197" />
-      <entry key="M30" value="10.80614691127086" />
-      <entry key="H1" value="11.843499935484695" />
-      <entry key="H2" value="12.792636796583892" />
-      <entry key="H4" value="16.494492347639785" />
-      <entry key="D1" value="68.55100871819518" />
-      <entry key="W1" value="124.38088421124667" />
+      <entry key="S2" value="1.00000007938821" />
+      <entry key="S5" value="1.001445866648472" />
+      <entry key="S10" value="1.0388816561703311" />
+      <entry key="S30" value="1.4315945322448191" />
+      <entry key="S60" value="1.8886581720033042" />
+      <entry key="M2" value="2.3190805183931253" />
+      <entry key="M5" value="2.9743720450726516" />
+      <entry key="M10" value="5.209767849208113" />
+      <entry key="M15" value="8.175328519226623" />
+      <entry key="M30" value="15.75043820651698" />
+      <entry key="H1" value="24.115390795706496" />
+      <entry key="H2" value="32.04618321006973" />
+      <entry key="H4" value="40.47094981927326" />
+      <entry key="D1" value="96.45022003618668" />
+      <entry key="W1" value="159.69820038617775" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.2824567265177585E-11" />
-      <entry key="MS500" value="0.008801712722634995" />
-      <entry key="S2" value="0.30629640641967765" />
-      <entry key="S5" value="0.6259574441827142" />
-      <entry key="S10" value="0.911434224057913" />
-      <entry key="S30" value="3.0054416646860074" />
-      <entry key="S60" value="6.798782983211539" />
-      <entry key="M2" value="14.383427882527204" />
-      <entry key="M5" value="35.00212307451815" />
-      <entry key="M10" value="56.90083956387419" />
-      <entry key="M15" value="69.03376646703468" />
-      <entry key="M30" value="85.1974856960772" />
-      <entry key="H1" value="95.31199112435863" />
-      <entry key="H2" value="104.9162040153784" />
-      <entry key="H4" value="146.60510538536528" />
-      <entry key="D1" value="768.821851608281" />
-      <entry key="W1" value="1544.1960842018166" />
+      <entry key="MS100" value="0.01151772826008673" />
+      <entry key="MS500" value="0.40951834892991384" />
+      <entry key="S2" value="0.7999601897845968" />
+      <entry key="S5" value="0.9162635241669228" />
+      <entry key="S10" value="1.020415902200102" />
+      <entry key="S30" value="1.8837803264188215" />
+      <entry key="S60" value="2.8455347090517353" />
+      <entry key="M2" value="3.712871462045475" />
+      <entry key="M5" value="6.825509090717034" />
+      <entry key="M10" value="25.0899572901903" />
+      <entry key="M15" value="51.500021018536216" />
+      <entry key="M30" value="123.55665842127382" />
+      <entry key="H1" value="206.7046496486084" />
+      <entry key="H2" value="285.41674063011175" />
+      <entry key="H4" value="369.2293957386672" />
+      <entry key="D1" value="1013.2473688224318" />
+      <entry key="W1" value="1868.9774745616182" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -98,18 +122,18 @@
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/alexander/Документи/Physic_models/lesson_10_perecolations",
+    "last_opened_file_path": "/home/alexander/Документи/TRNG/project/trng-avalanche-logger/ising_model/main.py",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "preferences.lookFeel"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/reports/01_statistical_analysis" />
       <recent name="$PROJECT_DIR$/data/NG_1_kt_315" />
       <recent name="$PROJECT_DIR$/result_analys" />
       <recent name="$PROJECT_DIR$/analys" />
       <recent name="$PROJECT_DIR$/data" />
-      <recent name="$PROJECT_DIR$" />
     </key>
   </component>
   <component name="RunManager">
@@ -122,13 +146,14 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="torch_env" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ising_model/main.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
