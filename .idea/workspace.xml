@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="21fccc7e-87ee-4f2e-983d-0107a3b22750" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1693587205842511E-143" />
+      <entry key="MS500" value="2.6024884293572356E-29" />
+      <entry key="S2" value="9.722270743741131E-8" />
+      <entry key="S5" value="0.0032442422702885832" />
+      <entry key="S10" value="0.12643615411941272" />
+      <entry key="S30" value="2.0731912132145243" />
+      <entry key="S60" value="5.59856126155791" />
+      <entry key="M2" value="12.30769435696934" />
+      <entry key="M5" value="30.144069950184793" />
+      <entry key="M10" value="49.317750458792844" />
+      <entry key="M15" value="60.05181875151259" />
+      <entry key="M30" value="74.44705170750146" />
+      <entry key="H1" value="83.5001240698507" />
+      <entry key="H2" value="92.1407390098993" />
+      <entry key="H4" value="130.1208979470403" />
+      <entry key="D1" value="700.2765201263935" />
+      <entry key="W1" value="1419.8166484899768" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000016321267" />
+      <entry key="S10" value="1.0000404102678953" />
+      <entry key="S30" value="1.0379017567840352" />
+      <entry key="S60" value="1.292498554843452" />
+      <entry key="M2" value="2.17499249950216" />
+      <entry key="M5" value="4.974785781872557" />
+      <entry key="M10" value="7.687745271503735" />
+      <entry key="M15" value="9.069419669417197" />
+      <entry key="M30" value="10.80614691127086" />
+      <entry key="H1" value="11.843499935484695" />
+      <entry key="H2" value="12.792636796583892" />
+      <entry key="H4" value="16.494492347639785" />
+      <entry key="D1" value="68.55100871819518" />
+      <entry key="W1" value="124.38088421124667" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.2824567265177585E-11" />
+      <entry key="MS500" value="0.008801712722634995" />
+      <entry key="S2" value="0.30629640641967765" />
+      <entry key="S5" value="0.6259574441827142" />
+      <entry key="S10" value="0.911434224057913" />
+      <entry key="S30" value="3.0054416646860074" />
+      <entry key="S60" value="6.798782983211539" />
+      <entry key="M2" value="14.383427882527204" />
+      <entry key="M5" value="35.00212307451815" />
+      <entry key="M10" value="56.90083956387419" />
+      <entry key="M15" value="69.03376646703468" />
+      <entry key="M30" value="85.1974856960772" />
+      <entry key="H1" value="95.31199112435863" />
+      <entry key="H2" value="104.9162040153784" />
+      <entry key="H4" value="146.60510538536528" />
+      <entry key="D1" value="768.821851608281" />
+      <entry key="W1" value="1544.1960842018166" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3M74huPCj7mJkWcplJH8AHPogFV" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.analysis.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.vpython_view.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "test",
+    "last_opened_file_path": "/home/alexander/Документи/Physic_models/lesson_10_perecolations",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/data/NG_1_kt_315" />
+      <recent name="$PROJECT_DIR$/result_analys" />
+      <recent name="$PROJECT_DIR$/analys" />
+      <recent name="$PROJECT_DIR$/data" />
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="trng-avalanche-logger" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="21fccc7e-87ee-4f2e-983d-0107a3b22750" name="Changes" comment="" />
+      <created>1794688394592</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794688394592</updated>
+    </task>
+    <servers />
+  </component>
+</project>
