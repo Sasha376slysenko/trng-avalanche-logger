@@ -27,6 +27,9 @@ class Model:
 
         # Declaration
         self.array_s: NDArray[np.int8]
+        self.b_up_1: NDArray[np.float64]
+        self.b_up_2: NDArray[np.float64]
+        self.b_down: NDArray[np.float64]
         self.array_t: NDArray[np.float64]
         self.array_M_r: NDArray[np.float64]
         self.array_low_t: NDArray[np.float64]
@@ -34,6 +37,7 @@ class Model:
         self.array_M_mas: NDArray[np.float64]
         self.array_x_MMS: NDArray[np.float64]
         self.array_high_t: NDArray[np.float64]
+        self.array_B_cycle: NDArray[np.float64]
         self.array_t_cycle: NDArray[np.float64]
         self.array_temp_MMS: NDArray[np.float64]
 
@@ -46,6 +50,12 @@ class Model:
         self.array_high_t = np.arange(self.T_min, self.T_max + self.dt, self.dt, dtype=np.float64)
         self.array_low_t = np.arange(self.T_max, self.T_min - self.dt, -self.dt, dtype=np.float64)
         self.array_t_cycle = np.concatenate([self.array_high_t, self.array_low_t])
+
+        # High magnificent vector (B) => Low magnificent vector
+        self.b_up_1 = np.arange(0.0, self.B + self.db, self.db, dtype=np.float64)
+        self.b_down = np.arange(self.B - self.db, -self.B - self.db, -self.db, dtype=np.float64)
+        self.b_up_2 = np.arange(-self.B + self.db, self.B + self.db, self.db, dtype=np.float64)
+        self.array_B_cycle = np.concatenate([self.b_up_1, self.b_down, self.b_up_2])
 
         # Points array
         self.n_temp: int = len(self.array_t)
@@ -139,14 +149,14 @@ class Model:
         exponent: float
 
         n: int = self.n
-        total_iters: int = n * n * n * self.number_monte_karlo
+        total_items: int = n * n * n * self.number_monte_karlo
 
-        rand_p = self.rnd.random(size=total_iters)
-        rand_i = self.rnd.integers(0, self.n, total_iters)
-        rand_j = self.rnd.integers(0, self.n, total_iters)
-        rand_k = self.rnd.integers(0, self.n, total_iters)
+        rand_p = self.rnd.random(size=total_items)
+        rand_i = self.rnd.integers(0, self.n, total_items)
+        rand_j = self.rnd.integers(0, self.n, total_items)
+        rand_k = self.rnd.integers(0, self.n, total_items)
 
-        for step in range(total_iters):
+        for step in range(total_items):
             i: int = rand_i[step]
             j: int = rand_j[step]
             k: int = rand_k[step]
@@ -215,7 +225,7 @@ class Model:
             self.array_temp_MMS[idx_t] = temp_i
 
 
-    def _run_ferromagnet(self) -> None:
+    def _run_ferromagnet(self, temp: float) -> None:
         """
         +------------------------------+
         |Algorithm A_6:                |
@@ -223,10 +233,11 @@ class Model:
         +------------------------------+
         :return: None
         """
-        self._run_thermodynamics_relaxation(b_field=0.0, temp=self.T_min)
+        self._init_grid(mag_induct_vec=0.0, temp=temp)
+        self._run_thermodynamics_relaxation(b_field=0.0, temp=temp)
 
         for idx_b, b_i in enumerate(self.array_B_mas):
-            self._step_relaxation(b_field=float(b_i), temp=self.T_min)
+            self._step_relaxation(b_field=float(b_i), temp=temp)
             self.array_M_r[idx_b] = self._total_magnetization()
 
 
@@ -249,7 +260,9 @@ class Model:
     def get_array_s(self) -> NDArray[np.int8]:
         return self.array_s
 
-    def init_grid(self, mag_induct_vec: float, temp: float) -> None:
+    def init_grid(self,
+                  mag_induct_vec: float,
+                  temp: float) -> None:
         self._init_grid(mag_induct_vec=mag_induct_vec, temp=temp)
 
     def get_temperature_cycle(self) -> NDArray[np.float64]:
@@ -261,15 +274,37 @@ class Model:
     def total_paramagnet(self) -> None:
         self._run_paramagnet()
 
-    def total_ferromagnet(self) -> None:
-        self._run_ferromagnet()
+    def get_b_cycle(self) -> NDArray[np.float64]:
+        return self.array_B_cycle
 
-    def step_ferromagnet(self,b_field: float, temp: float) -> None:
+    def total_ferromagnet(self, temp: float) -> None:
+        self._run_ferromagnet(temp)
+
+    def get_fer_array_m_r(self) -> NDArray[np.float64]:
+        return self.array_M_r
+
+    def get_array_b_mas(self) -> NDArray[np.float64]:
+        return self.array_B_mas
+
+    def step_ferromagnet(self,
+                         b_field: float,
+                         temp: float) -> float:
         self._run_thermodynamics_relaxation(b_field=b_field, temp=temp)
-
-    def step_paramagnet(self, b_field: float, temp: float) -> float:
-        self._init_grid(mag_induct_vec=float(b_field), temp=temp)
         return self._total_magnetization()
+
+    def step_paramagnet(self,
+                        idx_t: int,
+                        temp: float) -> Tuple[float, float, float]:
+        x_i: float = 0.0
+        temp_i: float = 0.0
+
+        for idx_b, b_i in enumerate(self.array_B_mas):
+            self._init_grid(mag_induct_vec=float(b_i), temp=float(temp))
+            self.array_M_mas[idx_b] = self._total_magnetization()
+        x_i, temp_i = self._mms()
+        self.array_x_MMS[idx_t] = x_i
+        self.array_temp_MMS[idx_t] = temp_i
+        return float(self.array_M_mas[-1]), x_i, temp_i
 
     def get_par_array_x_mms(self) -> NDArray[np.float64]:
         return self.array_x_MMS

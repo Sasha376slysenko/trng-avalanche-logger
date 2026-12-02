@@ -14,7 +14,7 @@ class Config:
     h: float= 1.054e-34           # Зведена стала Планка (Дж*с)
     m_e: float= 9.1e-31           # Маса електрона (кг)
     q_e: float = 1.6e-19          # Заряд електрона (Кл)
-    number_monte_karlo: int = 50      # Кількість кроків Монте-Карло (MCS)
+    number_monte_karlo: int = 30      # Кількість кроків Монте-Карло (MCS)
 
 
 # @dataclass
