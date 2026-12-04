@@ -7,7 +7,6 @@
     <list default="true" id="21fccc7e-87ee-4f2e-983d-0107a3b22750" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ising_model/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/ising_model/config.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ising_model/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/ising_model/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ising_model/model.py" beforeDir="false" afterPath="$PROJECT_DIR$/ising_model/model.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ising_model/vpython_view.py" beforeDir="false" afterPath="$PROJECT_DIR$/ising_model/vpython_view.py" afterDir="false" />
     </list>
@@ -28,61 +27,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000008009000632" />
-      <entry key="MS500" value="1.1056969003853745" />
-      <entry key="S2" value="2.1694634934249812" />
-      <entry key="S5" value="3.2775823225386747" />
-      <entry key="S10" value="3.97393846135334" />
-      <entry key="S30" value="4.610890755953168" />
-      <entry key="S60" value="4.807917279855787" />
-      <entry key="M2" value="5.404232748364265" />
-      <entry key="M5" value="10.933427002070617" />
-      <entry key="M10" value="18.821845587185916" />
-      <entry key="M15" value="23.60130534313904" />
-      <entry key="M30" value="32.82819890554581" />
-      <entry key="H1" value="61.15220282557982" />
-      <entry key="H2" value="141.98656736754685" />
-      <entry key="H4" value="278.67790636122294" />
-      <entry key="D1" value="1042.6979141288605" />
-      <entry key="W1" value="2083.8129503376576" />
+      <entry key="MS100" value="1.000000003154372" />
+      <entry key="MS500" value="1.0199426370129523" />
+      <entry key="S2" value="1.3757903695163907" />
+      <entry key="S5" value="1.6760491303278877" />
+      <entry key="S10" value="1.8222220687429203" />
+      <entry key="S30" value="1.936834860949026" />
+      <entry key="S60" value="1.9679048776466368" />
+      <entry key="M2" value="1.9864794899783205" />
+      <entry key="M5" value="2.473336991614709" />
+      <entry key="M10" value="8.654960562673445" />
+      <entry key="M15" value="22.542909350120798" />
+      <entry key="M30" value="83.20437875985884" />
+      <entry key="H1" value="195.19617600840948" />
+      <entry key="H2" value="351.42105123648395" />
+      <entry key="H4" value="553.3092376942142" />
+      <entry key="D1" value="1530.767033395063" />
+      <entry key="W1" value="2864.405804955667" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="3.037655973726098E-237" />
-      <entry key="S2" value="7.423943306413071E-60" />
-      <entry key="S5" value="2.229738119937812E-24" />
-      <entry key="S10" value="1.49323076580412E-12" />
-      <entry key="S30" value="1.1431818530994318E-4" />
-      <entry key="S60" value="0.010885786831358317" />
-      <entry key="M2" value="0.12309778065450387" />
-      <entry key="M5" value="0.7184332115986723" />
-      <entry key="M10" value="1.4344267679678893" />
-      <entry key="M15" value="1.8541548631071496" />
-      <entry key="M30" value="2.831250838301512" />
-      <entry key="H1" value="6.888917738259632" />
-      <entry key="H2" value="17.892495854404" />
-      <entry key="H4" value="35.221344257381105" />
-      <entry key="D1" value="117.94769239582254" />
-      <entry key="W1" value="209.03036623522684" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="5.296E-321" />
+      <entry key="S5" value="1.1257516151000812E-128" />
+      <entry key="S10" value="1.4888646963181355E-64" />
+      <entry key="S30" value="8.465436020192955E-22" />
+      <entry key="S60" value="4.433273593545752E-11" />
+      <entry key="M2" value="1.2496039403819243E-5" />
+      <entry key="M5" value="0.03794444891642522" />
+      <entry key="M10" value="0.779180548203804" />
+      <entry key="M15" value="2.441332246910655" />
+      <entry key="M30" value="9.24621969313375" />
+      <entry key="H1" value="21.687722685524665" />
+      <entry key="H2" value="39.55052060357494" />
+      <entry key="H4" value="62.46515474226498" />
+      <entry key="D1" value="170.17562490653958" />
+      <entry key="W1" value="294.7673871295358" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0020365299129846384" />
-      <entry key="MS500" value="0.3786935160535245" />
-      <entry key="S2" value="1.8088631339609673" />
-      <entry key="S5" value="3.0383962963830435" />
-      <entry key="S10" value="3.816067615140225" />
-      <entry key="S30" value="4.54521190203531" />
-      <entry key="S60" value="4.782440721284874" />
-      <entry key="M2" value="5.498674579590997" />
-      <entry key="M5" value="11.61379664141016" />
-      <entry key="M10" value="20.220608263414032" />
-      <entry key="M15" value="25.425434298441814" />
-      <entry key="M30" value="35.63925655115023" />
-      <entry key="H1" value="68.02438898343212" />
-      <entry key="H2" value="159.86155451263878" />
-      <entry key="H4" value="313.88295478141566" />
-      <entry key="D1" value="1160.636657225188" />
-      <entry key="W1" value="2292.8410181458503" />
+      <entry key="MS100" value="0.779164582603633" />
+      <entry key="MS500" value="0.9709863571678127" />
+      <entry key="S2" value="1.362091095051418" />
+      <entry key="S5" value="1.670134349501388" />
+      <entry key="S10" value="1.819160126205613" />
+      <entry key="S30" value="1.9357870003523525" />
+      <entry key="S60" value="1.9673772550244277" />
+      <entry key="M2" value="1.986220291146541" />
+      <entry key="M5" value="2.51028654801928" />
+      <entry key="M10" value="9.427219029028329" />
+      <entry key="M15" value="24.96980996974032" />
+      <entry key="M30" value="92.42036223387929" />
+      <entry key="H1" value="216.8457350473411" />
+      <entry key="H2" value="390.93604602408624" />
+      <entry key="H4" value="615.7460948039247" />
+      <entry key="D1" value="1700.9296841555092" />
+      <entry key="W1" value="3159.1699518376427" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -94,21 +93,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.analysis.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.vpython_view.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/alexander/Документи/TRNG/project/trng-avalanche-logger/ising_model/main.py",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.analysis.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.vpython_view.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/alexander/Документи/TRNG/project/trng-avalanche-logger/ising_model/main.py&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/reports/01_statistical_analysis" />
@@ -130,7 +129,7 @@
       <option name="SDK_HOME" value="" />
       <option name="SDK_NAME" value="torch_env" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
+      <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="RUN_TOOL" value="" />

@@ -16,7 +16,5 @@ class Config:
     q_e: float = 1.6e-19          # Заряд електрона (Кл)
     number_monte_karlo: int = 30      # Кількість кроків Монте-Карло (MCS)
 
-
-# @dataclass
-# class ExportResults:
-#
+    csv_path: Path = Path(__file__).parent.parent / "data"
+    csv_path = csv_path / "central_opto_6n137_battery_dual_kt315_kt361" / "TRNG_00.CSV"
