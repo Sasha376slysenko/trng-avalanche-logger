@@ -7,5 +7,6 @@ def main() -> None:
     # ising.run_visualizer_hysteresis()
 
 
+
 if __name__ == "__main__":
     main()
