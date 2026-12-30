@@ -4,66 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="21fccc7e-87ee-4f2e-983d-0107a3b22750" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/dictionaries/project.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/.idea/Voltage_program_ard.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/.idea/arduino-settings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_0.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_1.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_10.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_11.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_12.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_13.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_14.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_15.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_16.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_17.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_18.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_19.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_2.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_20.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_21.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_22.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_23.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_3.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_4.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_5.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_6.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_7.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_8.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/DATA/VAH_9.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/analyze_data.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/config.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/frimware/Voltage_program_ard.ino" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/frimware/sketch_dec23a/sketch_dec23a.ino" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/frimware/sketch_dec25a/sketch_dec25a.ino" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/frimware/sketch_i2c_test_monitor/sketch_i2c_test_monitor.ino" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/frimware/test_blink_led/test_blink_led.ino" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/frimware/test_i2c_choose_pin/test_i2c_choose_pin.ino" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/main.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_0_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_11_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_13_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_15_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_1_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_2_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_3_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_4_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_5_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/VAH_6_4panels.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/baseline.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/baseline_runs.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Voltage_program_ard/results/fit_results.csv" beforeDir="false" />
-    </list>
+    <list default="true" id="21fccc7e-87ee-4f2e-983d-0107a3b22750" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
